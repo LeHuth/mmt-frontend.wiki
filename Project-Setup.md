@@ -18,7 +18,7 @@ Node Version Manager (NVM) is a convenient tool that enables you to manage multi
 <details>
 <summary><h3>Windows</h3></summary>
 <ul>
-<li><a href="[https://www.example.com/my great page](https://github.com/coreybutler/nvm-windows/releases)">Visit the NVM for Windows GitHub repository</a></li>
+<li><a href="https://github.com/coreybutler/nvm-windows/releases">Visit the NVM for Windows GitHub repository</a></li>
 <li> Download the latest 'nvm-setup.zip' file from the 'Assets' section.</li>
 <li> Extract the ZIP file and run the 'nvm-setup.exe' executable to start the installation process.</li>
 <li> Follow the installation wizard, and after completing the installation, restart your computer.</li>
