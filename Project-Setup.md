@@ -32,7 +32,11 @@ Node Version Manager (NVM) is a convenient tool that enables you to manage multi
 Yarn is a popular package manager for JavaScript projects that provides an alternative to npm. In this guide, we'll walk you through installing Yarn on Windows, macOS, and Ubuntu.
 
 ### Linux (Ubuntu)
-* 
+* Open your terminal.
+* Configure the Yarn repository and import the repository's GPG key by running: `curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
+* Update the package list and install Yarn: `sudo apt-get update` and `sudo apt-get install yarn`
+* Verify the installation by running: `yarn --version`
 
 
 ### Windows
