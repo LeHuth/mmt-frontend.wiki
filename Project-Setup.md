@@ -1,10 +1,13 @@
 ## Install Nodejs
 
 ### Linux (Ubuntu)
-* `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash`
-* `source ~/.bashrc`
-* `nvm list-remote`
-* `nvm install v16.14.0`
+* Open your terminal.
+* To download and install NVM, run the following command: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash`
+* After the installation completes, close and reopen your terminal.
+* Source your shell configuration file: `source ~/.bashrc`
+* Verify the installation by running: `nvm --version`
+* To install Node.js 16.14.0, run the following command: `nvm install 16.14.0`
+* Verify that the installation was successful by checking the version: `node --version`
 
 ### Windows
 * [Visit the NVM for Windows GitHub repository](https://github.com/coreybutler/nvm-windows/releases)
