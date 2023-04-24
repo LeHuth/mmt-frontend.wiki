@@ -29,9 +29,21 @@ Node Version Manager (NVM) is a convenient tool that enables you to manage multi
 
 ## Install Yarn
 
+Yarn is a popular package manager for JavaScript projects that provides an alternative to npm. In this guide, we'll walk you through installing Yarn on Windows, macOS, and Ubuntu.
+
 ### Linux (Ubuntu)
+* 
+
 
 ### Windows
-* Run `npm i -g yarn` in your cmd
+* [Visit the Yarn official website](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
+* Download the latest 'Yarn-1.xx.x.msi' file (replace 'xx' with the version number).
+* Run the downloaded 'Yarn-1.xx.x.msi' installer and follow the installation wizard.
+* After completing the installation, restart your computer.
+* Open a Command Prompt or PowerShell window and verify the installation by running: `yarn --version`
 
 ### MacOs
+* Open your terminal.
+* If you don't have Homebrew installed, run the following command to install it: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+* Install Yarn using Homebrew: `brew install yarn`
+* Verify the installation by running: `yarn --version`
