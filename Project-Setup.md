@@ -3,13 +3,15 @@
 Node Version Manager (NVM) is a convenient tool that enables you to manage multiple versions of Node.js on your system. In this guide, we'll walk you through installing Node.js version 16.14.0 using NVM on various systems.
 <details>
 <summary><h3> Linux (Ubuntu)</h3> </summary>
-- Open your terminal.
-- To download and install NVM, run the following command: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash`
+<ul>
+<li> Open your terminal.</li>
+<li> To download and install NVM, run the following command: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash` </li>
 - After the installation completes, close and reopen your terminal.
 - Source your shell configuration file: `source ~/.bashrc`
 - Verify the installation by running: `nvm --version`
 - To install Node.js 16.14.0, run the following command: `nvm install 16.14.0`
 - Verify that the installation was successful by checking the version: `node --version`
+</ul>
 </details>
 ### Windows
 * [Visit the NVM for Windows GitHub repository](https://github.com/coreybutler/nvm-windows/releases)
