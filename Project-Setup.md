@@ -75,3 +75,9 @@ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/source
 <li> Verify the installation by running: <code>yarn --version</code></li>
 </ul>
 </details>
+
+
+## Clone and start projects
+* Clone the Git repository by running the following command in your terminal/command prompt: `git clone git@github.com:LeHuth/mmt-frontend.git` and `git clone git@github.com:LeHuth/mmt-backend.git`
+* Navigate into the cloned repository by running the following command in your terminal/command prompt: `cd <repository_name>`
+* Install the project's dependencies using Yarn by running the following command in your terminal/command prompt: `yarn install`
