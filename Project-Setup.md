@@ -43,6 +43,9 @@ Node Version Manager (NVM) is a convenient tool that enables you to manage multi
 
 Yarn is a popular package manager for JavaScript projects that provides an alternative to npm. In this guide, we'll walk you through installing Yarn on Windows, macOS, and Ubuntu.
 
+<code> npm install --global yarn </code>
+
+<h4>Alternatives</h4>
 <details>
 <summary><h3> Linux (Ubuntu)</h3></summary>
 <ul>
