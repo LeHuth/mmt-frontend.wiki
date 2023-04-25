@@ -76,8 +76,25 @@ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/source
 </ul>
 </details>
 
+## Install MongoDB
+Please follow the [official guide](https://www.mongodb.com/docs/manual/administration/install-community/)
+
 
 ## Clone and start projects
-* Clone the Git repository by running the following command in your terminal/command prompt: `git clone git@github.com:LeHuth/mmt-frontend.git` and `git clone git@github.com:LeHuth/mmt-backend.git`
-* Navigate into the cloned repository by running the following command in your terminal/command prompt: `cd <repository_name>`
-* Install the project's dependencies using Yarn by running the following command in your terminal/command prompt: `yarn install`
+* Clone the Git repository by running the following command in your terminal/command prompt:<br> `git clone git@github.com:LeHuth/mmt-frontend.git` and `git clone git@github.com:LeHuth/mmt-backend.git`
+* Navigate into the cloned repository by running the following command in your terminal/command prompt:<br> `cd <repository_name>`
+* Install the project's dependencies using Yarn by running the following command in your terminal/command prompt:<br> `yarn install`
+
+### Start the Frontend
+* Open your terminal/command prompt and navigate to the root directory of the cloned repository.
+* add a `.env` file to the root of the directory with the following entries:
+  * JWT_SECRET=<secret-key>
+* Run `yarn dev`
+
+### Start the Backend
+* Open your terminal/command prompt and navigate to the root directory of the cloned repository.
+* add a `.env` file to the root of the directory with the following entries:
+  * MONGO_URI=
+  * PORT=8080
+  * JWT_SECRET=<secret-key>
+* Run `yarn start`
