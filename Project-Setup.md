@@ -88,13 +88,13 @@ Please follow the [official guide](https://www.mongodb.com/docs/manual/administr
 ### Start the Frontend
 * Open your terminal/command prompt and navigate to the root directory of the cloned repository.
 * add a `.env` file to the root of the directory with the following entries:
-  * JWT_SECRET=<secret-key>
+  * JWT_SECRET=secret-jwt-key
 * Run `yarn dev`
 
 ### Start the Backend
 * Open your terminal/command prompt and navigate to the root directory of the cloned repository.
 * add a `.env` file to the root of the directory with the following entries:
-  * MONGO_URI=
+  * MONGO_URI=your-mongo-key
   * PORT=8080
-  * JWT_SECRET=<secret-key>
+  * JWT_SECRET=secret-jwt-key
 * Run `yarn start`
