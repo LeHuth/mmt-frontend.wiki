@@ -1,7 +1,7 @@
 
 # Protokoll vom 24.04.23
 
-Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Memet, <br>Leonard
+Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Mehmet Fatih Yilmaz, <br>Leonard Huth
 
 ---
 
@@ -32,8 +32,8 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 ## Orga
 
-- Memet ist Kontaktperson zwischen dem Team und dem Dozenten<br>
-- Memet schickt Bestätigungsmail an Dozenten welcher Termin final ist<br>
+- Mehmet ist Kontaktperson zwischen dem Team und dem Dozenten<br>
+- Mehmet schickt Bestätigungsmail mit finalem Termin an Dozenten
 - Zum Projekt und dessen Struktur<br>
 
 ---
