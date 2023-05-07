@@ -20,7 +20,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 ---
 
-## Best Practices 
+### Best Practices 
 
 - <b>KOMMUNIKATION IM TEAM<b>
 - Probleme sofort ansprechen
@@ -38,7 +38,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 ---
 
-## Doku/Wiki
+### Doku/Wiki
 
 - Team vorstellen
 - Entwickler Doku
@@ -47,7 +47,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 - keine txt Datei mit API Beschreibung etc.
 
 
-## Nächste Aufgaben:
+### Nächste Aufgaben:
 
 - Techstack aufsetzen -> jeder im Team kann arbeiten
 - Grundstruktur Doku (Meeting-Doku / Tech-Doku)
