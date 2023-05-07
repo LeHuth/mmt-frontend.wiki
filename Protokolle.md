@@ -5,7 +5,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 ---
 
-## Allgemeiner Ablauf der Termine:
+### Allgemeiner Ablauf der Termine:
 
 - <b>Vorbereitet kommen<b>
 - Code fertig zusammengeführt
