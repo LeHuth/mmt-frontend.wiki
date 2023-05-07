@@ -30,7 +30,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 - Terminabstimmung
 - Festgehalten entweder Montags 12:15 oder Montags 16 Uhr
 
-## Orga
+### Orga
 
 - Mehmet ist Kontaktperson zwischen dem Team und dem Dozenten<br>
 - Mehmet schickt Bestätigungsmail mit finalem Termin an Dozenten
