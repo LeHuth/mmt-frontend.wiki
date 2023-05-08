@@ -67,27 +67,27 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
  - Frontend -> DAniel und Elena Landingpage und Login/Register
 
- - Backend -> Leonard
-     ° Problem: Bilder/ Image in der Datenbank ablegen
-     ° Lösung mit Google-irgendwas... 
-     ° Min-IO - alles auf eigener Infrastruktur hosten 
+ - Backend -> Leonard<br>
+     ° Problem: Bilder/ Image in der Datenbank ablegen<br>
+     ° Lösung mit Google-irgendwas... <br>
+     ° Min-IO - alles auf eigener Infrastruktur hosten <br>
      °
 
 
-- Backend -> Sophia
-     ° User-Controller, - Model, -Router
-     ° Ticket-Controller, -Model, -Router
+- Backend -> Sophia<br>
+     ° User-Controller, - Model, -Router<br>
+     ° Ticket-Controller, -Model, -Router<br>
 
 
 ### Anregungen: 
- - ERM-Model erstellen - skizzieren 
- - Beispiel Tools ERM-Model/ Daten-Model: Draw io
- - Angebot von Markus Review von einem Daten-Model für nächsten Termin 
- - Sicherheitsaspekte auf jeden fall beachten (Passwort vergessen, erst Mail und darüber Passwort zurücksetzten etc.)
+ - ERM-Model erstellen - skizzieren<br> 
+ - Beispiel Tools ERM-Model/ Daten-Model: Draw io<br>
+ - Angebot von Markus Review von einem Daten-Model für nächsten Termin<br>
+ - Sicherheitsaspekte auf jeden fall beachten (Passwort vergessen, erst Mail und darüber Passwort zurücksetzten etc.)<br>
    ° die Wichtigsten Sicherheitsaspekte
 
-### Aufgaben für nächste Woche: 
- - wenn Fronend aufgerufen wird direkt ins Backend geschikt
- - schickt der Server Text oder Error Codes Überlegen (Thema Sprachen) 
+### Aufgaben für nächste Woche:<br>
+ - wenn Fronend aufgerufen wird direkt ins Backend geschikt<br>
+ - schickt der Server Text oder Error Codes Überlegen (Thema Sprachen)<br>
 
 
