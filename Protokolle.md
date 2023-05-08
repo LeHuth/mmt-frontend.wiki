@@ -61,7 +61,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Mehmet Fatih Yilmaz, <br>Leonard Huth
 
----
+
 
 ## 1. Teil Präsentation des Erarbeiteten 
 
