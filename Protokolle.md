@@ -89,5 +89,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 ### Aufgaben für nächste Woche:<br>
  - wenn Fronend aufgerufen wird direkt ins Backend geschikt<br>
  - schickt der Server Text oder Error Codes Überlegen (Thema Sprachen)<br>
+ - Releaserhythmus 
+ - 
 
 
