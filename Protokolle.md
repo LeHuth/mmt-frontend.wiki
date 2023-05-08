@@ -55,3 +55,32 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 - Architektur - Backend / Datenbank -> kommuniziert mit -> Frontend
 - Erste Tickets angelegt in Meilensteine aufgeteilt
 - Releaserythmus
+
+
+# Protokoll vom 08.05.2023
+
+Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Mehmet Fatih Yilmaz, <br>Leonard Huth
+
+---
+
+## 1. Teil Präsentation des Erarbeiteten 
+
+ - Frontend -> DAniel und Elena Landingpage und Login/Register
+
+ - Backend -> Leonard
+     ° Problem: Bilder/ Image in der Datenbank ablegen
+     ° Lösung mit Google-irgendwas... 
+     ° Min-IO - alles auf eigener Infrastruktur hosten 
+     °
+
+
+- Backend -> Sophia
+     ° User-Controller, - Model, -Router
+     ° Ticket-Controller, -Model, -Router
+
+
+Anregungen: 
+
+ - ERM-Model erstellen - skizzieren 
+ - Beispiel Tools ERM-Model/ Daten-Model: Draw io
+
