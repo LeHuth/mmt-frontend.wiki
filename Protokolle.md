@@ -79,8 +79,9 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
      ° Ticket-Controller, -Model, -Router
 
 
-Anregungen: 
+### Anregungen für die nächste Woch/ Zeit: 
 
  - ERM-Model erstellen - skizzieren 
  - Beispiel Tools ERM-Model/ Daten-Model: Draw io
+ - Angebot von Markus Review von einem Daten-Model für nächsten Termin 
 
