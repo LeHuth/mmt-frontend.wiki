@@ -65,9 +65,9 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 ## 1. Teil Präsentation des Erarbeiteten 
 
- - Frontend -> DAniel und Elena Landingpage und Login/Register
+ - Frontend -> Daniel und Elena Login/Register und Landingpage
 
- - Backend -> Leonard<br>
+ - Backend -> Leonard
      ° Problem: Bilder/ Image in der Datenbank ablegen<br>
      ° Lösung mit Google-irgendwas... <br>
      ° Min-IO - alles auf eigener Infrastruktur hosten <br>
@@ -81,15 +81,23 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 
 ### Anregungen: 
  - ERM-Model erstellen - skizzieren<br> 
- - Beispiel Tools ERM-Model/ Daten-Model: Draw io<br>
- - Angebot von Markus Review von einem Daten-Model für nächsten Termin<br>
- - Sicherheitsaspekte auf jeden fall beachten (Passwort vergessen, erst Mail und darüber Passwort zurücksetzten etc.)<br>
+ - Beispiel Tools ERM-Model/ Daten-Model: Draw io
+ - Angebot von Markus Review von einem Daten-Model für nächsten Termin
+ - Sicherheitsaspekte auf jeden fall beachten (Passwort vergessen, erst Mail und darüber Passwort zurücksetzten etc.)
    ° die Wichtigsten Sicherheitsaspekte
 
-### Aufgaben für nächste Woche:<br>
- - wenn Fronend aufgerufen wird direkt ins Backend geschikt<br>
- - schickt der Server Text oder Error Codes Überlegen (Thema Sprachen)<br>
- - Releaserhythmus 
+### Aufgaben für nächste Woche:
+ - wenn Fronend aufgerufen wird direkt ins Backend geschikt
+ - Backend und Frontend sind aus den Flitterwochen zurück 
+ - schickt der Server Text oder Error Codes Überlegen (Thema Sprachen)
+ - Releaserhythmus
  - 
+
+ ### was ist nächste Woche fertig?
+ - shopping cart / Authentifizierung
+ - middleware (man kann sich nicht ausloggen ohne laufende Session etc)
+ - Testing (User...)
+ - Frontend 
+ - (ERM...)
 
 
