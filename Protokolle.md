@@ -117,7 +117,7 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 - Backendtests testen richtig die API nicht nur Unit-Tests
 
 
-### bis Playtest (KW 22)
+### bis Playtest (KW 22/23)
 
 - unsere Idee sollte erkennbar und präsentierbar sein
 - deswegen vorher auch einmal Release, damit Fehler vorher aufkommen und bearbeitbar sind
@@ -133,13 +133,18 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
 - Bilder hochladen muss funktionieren
 - Suche für Events und User ( das man als Admin Usre suchen kann) Events im Frontend
 
+---
 
-- Markus dazu:
+Markus dazu:
 
-ich als User muss benutzten können - Admin muss nicht bis playtest Event anlegen können ->
-als Enduser muss ich Seite und deren Main-Funktionen benutzten können
+- ich als User muss benutzten können - Admin muss nicht bis playtest Event anlegen können ->
+- als Enduser muss ich Seite und deren Main-Funktionen benutzten können
 
+-> darauf konzentrieren dass man sachen in den Shoppincart machen kann -> 
 
+DEMO FERTIG MACHEN !! 
+
+- die Seite und anhand dessen wirklich zeigen was implementiert ist und demonstrieren kann was erarbeitet wurde, nicht im Code zeigen 
 
 
 
@@ -148,4 +153,7 @@ als Enduser muss ich Seite und deren Main-Funktionen benutzten können
 
 - Tests in die Entwickler Doku - wie werden die Tests ausgelöst? 
 - Post man zum testen bevor automatisierte Tests implementiert sind und funktionieren (insomnia/ Postman ...)
+
+Markus: Design soll in die Richtung gehen, in die wir gehen wollten 
+- App soll in ne Richtung gehen, dass wir aus User sicht in einen Vortschritt gehen (Benutzbarkeit!)
 
