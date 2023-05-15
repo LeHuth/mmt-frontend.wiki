@@ -101,3 +101,51 @@ Anwesenheit:<br> Sophia Corell,<br> Daniel Mühlbayer,<br> Elena Witecka,<br> Me
  - (ERM...)
 
 
+# Protokoll 15.05.2023
+
+### 1. Teil - zeigen was Erarbeitet wurde 
+
+- ERM-Model (Sophia)
+
+- Backend und Frontend sprechen mit einander (Leo)
+
+- Releaserhythmus: alle zwei Wochen (TO DO)
+(CI- contunues integration und continues devolement) - 
+- pipeline ...? sind die Tests durchgelaufen - ist die Pipeline durchgelaufen ..
+
+- haben wir übersicht über codecoverage? - sollen wir vielleicht machen?
+- Backendtests testen richtig die API nicht nur Unit-Tests
+
+
+### bis Playtest (KW 22)
+
+- unsere Idee sollte erkennbar und präsentierbar sein
+- deswegen vorher auch einmal Release, damit Fehler vorher aufkommen und bearbeitbar sind
+- erstmal funktionieren, bovor super schick ...
+- im Team priorisieren was wollen wir zeigen/ was muss funktionieren 
+
+
+### Aufgaben für die nächste Woche:
+
+- Das was Leo gebastelt hat hat soll so umgesetzt werden mit den Designs die im Endeffekt verwenden wollen
+- Frontend: Startseite: muss in die Richtung gehen, so wie wie wir es final haben  wollen
+- SopCart wie Startseite
+- Bilder hochladen muss funktionieren
+- Suche für Events und User ( das man als Admin Usre suchen kann) Events im Frontend
+
+
+- Markus dazu:
+
+ich als User muss benutzten können - Admin muss nicht bis playtest Event anlegen können ->
+als Enduser muss ich Seite und deren Main-Funktionen benutzten können
+
+
+
+
+
+
+### TO DO
+
+- Tests in die Entwickler Doku - wie werden die Tests ausgelöst? 
+- Post man zum testen bevor automatisierte Tests implementiert sind und funktionieren (insomnia/ Postman ...)
+
