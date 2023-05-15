@@ -154,6 +154,11 @@ DEMO FERTIG MACHEN !!
 - Tests in die Entwickler Doku - wie werden die Tests ausgelöst? 
 - Post man zum testen bevor automatisierte Tests implementiert sind und funktionieren (insomnia/ Postman ...)
 
+
 Markus: Design soll in die Richtung gehen, in die wir gehen wollten 
 - App soll in ne Richtung gehen, dass wir aus User sicht in einen Vortschritt gehen (Benutzbarkeit!)
+- swagger Doku (?) - tooling drum herum 
+- mehr austauschen im Team als Anregung
+
+
 
