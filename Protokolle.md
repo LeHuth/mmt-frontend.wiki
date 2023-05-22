@@ -259,7 +259,7 @@ Chance auch zum Austauschen mit anderen Komolitonen
 
 tische bekommen wir um diese auch gestalten und kreativ auch vielleihcht zum thema 
 
-
+sachen anbieten ,wie Kekse, also Interaktion auffordern 
 
 team muss vollständig anwesend sein, haben einen Block für den wir uns entscheiden müssen
 müssen auch in einem der anderen blöcke die anderen Projekte testen 
@@ -268,3 +268,14 @@ müssen auch in einem der anderen blöcke die anderen Projekte testen
 ### 3. Teil was ist zu tun:
 
 was ist für den Playtest wichtig, was muss fertig sein, 
+
+
+- shoppingCart fertig 
+- events werden auf der Landingpage werden angezeigt 
+- 
+
+
+Meetings vorbereiten - gemerched und läuft
+
+Begriffe kennen
+
