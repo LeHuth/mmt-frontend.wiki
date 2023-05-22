@@ -162,3 +162,109 @@ Markus: Design soll in die Richtung gehen, in die wir gehen wollten
 
 
 
+# Protokoll 22.05.2023
+
+### 1. Teil Präsentation
+
+Präsi: Daniel 
+
+- Map libraries
+- karte, Login, registrieren
+- future work: 
+   - über "MY" hovern/klicken, um zB. zu meinem Account kommen 
+   - Tickets klicken, zu Tickets kommen / Tickets anzeigen 
+
+- Markus hat ein Bild von dem in welche Richtung unsere Anwendung gehen soll. Findet ber Cool 🥇 
+
+Mehmmet: 
+
+hat eventlocation als Entity angelegt
+- venue/event location sind Stammdaten (Vorschlag von Markus)
+- freut ihn, wie wir hier vorgehen (prozessdurchlauf, mit event locations) - er würde: Phythpnscript schreiben, das einmal 30 daten der Events schreibt und (lokal) speichert also manuell eingespeist werden. 
+
+
+"Großartig" 🥇
+
+Sophia: Shoppingcart
+
+zum nächsten Mal: 
+- Tests für die Endpunkte
+- Swagger Doku 
+
+
+Elena: 
+
+- Tickets-Design 
+_ componenten erstellen
+
+
+### Teil 2:
+
+*Playtest:*
+
+Anforderungen:
+
+- Test plan erstellen 
+   - wir fargen uns: was sind die wichtigsten Funktionen
+- was ist unser USP
+- DAS CORSTELLEN DAS UNSERE APP ABGRENZT VON ANDEREN
+- KLEINER TESTLAUF ERSTELLEN 
+
+- probant möchte testeen: einer erklärt in 30 sec.. worum gehts 
+
+
+- gehe zur webseite
+- registrire user
+- ...
+
+Tester sollte alleine den Testplan abarbeiten können 
+
+z.B. mit der extravaganten Navigation über den Header 
+das istein gutes Beispiel 
+
+wenn wir sehen dass die leute das nicht checken, ist das das Feedback für uns noch mal zu überdenken... 
+
+
+
+Diesen teil auch Protokollieren ("braucht 10 sec. um den richtigen Button zu finden") das heraus zu bekommen geht. es
+
+ein testdurchlauf ca 5 min Dauer, nicht länger
+durchlauf erhöhen, und zwei rechner hinstellen?
+
+Umfrage:
+
+Umfrage nach dem der playtest erfolgt ist
+mit zettel und Stift oder google docs (zweiteres eher)
+
+beispiel Frage: Wie gut ist die usability von 1 (schlecht) bis 10 (sehr gut) 
+
+Ziel des Playtests: Funktioniert unsere Anwednung richtig?
+- was ist wichtig an unserer App, funktioniren unsere Klick-wege 
+
+
+wie gut konntest du ein ticket in den cart packen? 
+
+wie gut hast du events gefunden
+
+Wie gut kamst du mit der 3D Karte 
+
+---
+
+!! SEIT KREATIV !!
+
+
+
+Chance auch zum Austauschen mit anderen Komolitonen 
+
+
+tische bekommen wir um diese auch gestalten und kreativ auch vielleihcht zum thema 
+
+
+
+team muss vollständig anwesend sein, haben einen Block für den wir uns entscheiden müssen
+müssen auch in einem der anderen blöcke die anderen Projekte testen 
+
+
+### 3. Teil was ist zu tun:
+
+was ist für den Playtest wichtig, was muss fertig sein, 
