@@ -279,3 +279,23 @@ Meetings vorbereiten - gemerched und läuft
 
 Begriffe kennen
 
+---
+
+# Protokoll 05.06.2023
+
+- gedanken um payment/payout prozess machen. -> doku
+
+
+- UML diagramm in die doku packen
+
+- Survey:
+    - qualiaet gut
+    - bisschen mehr fragen zu dem design
+
+- Ticket QR code scannen
+
+- Fokus auf playtest um raus zu finden wie gut unser Interface ankommt
+
+- bis DO. testcases definieren
+
+
