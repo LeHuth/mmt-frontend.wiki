@@ -299,3 +299,30 @@ Begriffe kennen
 - bis DO. testcases definieren
 
 
+# Team Meeting 12.06.2023
+
+- Rückblick Playtest
+
+ Die Idee an sich funktioniert, der Ansatz ist erfolgreich
+
+für die nächste Woche:
+
+FRONTEND
+
+- abrunden durch feedback, wie wenn man etwas in den Warenkorb legt, es angezeigt wird, dass etwas im Warenkorb ist
+- eventuell log in für Organizer
+- Bild für Dokumentation, wo findet man was?
+
+- contunes integration?
+
+- läuft nicht local (Kriterium zur abgabe erfüllt)
+
+- Abgabe Veranstaltung 13.07 und 14.07 (Donnerstag -12:15 oder Freitag - 14:15) einen Tag aussuchen und Slot buchen - vollen tag dann da sein an dem man Vorträgt
+
+
+25 min - 5 min  Q&A
+
+19.07 Entgülzige Abgabe
+
+Wiki vollständig - App klickbar etc. 
+
