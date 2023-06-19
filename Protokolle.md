@@ -326,3 +326,28 @@ FRONTEND
 
 Wiki vollständig - App klickbar etc. 
 
+# Meeting 19.06.2023
+
+Vorstellung: My-Page
+
+Vorstellung: der verwendeten Thechniken
+
+Vorstellung: Ticket-seite
+
+Vorstellung: QR-Code-Scanner
+
+TO DO:
+ - sehen dass man eingelogged ist
+ - order history 
+ - uuid-Überlegung (QR-Cdoe-Überlegung)
+
+swagger Doku 
+
+tools die aus code ne swagger dokumentation ?
+swagger ui
+
+TO DO Nächste woche:
+
+showcase
+order history 
+logged in status 
