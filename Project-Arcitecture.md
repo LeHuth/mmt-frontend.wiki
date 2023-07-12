@@ -1,4 +1,6 @@
 <img width="2271" alt="Untitled" src="https://github.com/LeHuth/mmt-frontend/assets/73338557/fa1f83cd-c8ed-41da-be2e-1e5c6823d402">
+![something](https://github.com/LeHuth/mmt-frontend/assets/73338557/eb6ca2b5-bc31-4fcd-8e32-fc96fe053e21)
+![tech_stack_mmt](https://github.com/LeHuth/mmt-frontend/assets/73338557/eb6ca2b5-bc31-4fcd-8e32-fc96fe053e21)
 
 # Our Web App Architecture
 
