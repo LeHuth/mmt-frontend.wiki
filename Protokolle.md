@@ -353,3 +353,15 @@ order history
 logged in status 
 
 
+# Meeting 26.06.2023
+
+- QR-CODE SCAN CHECK 
+- Design Überarbeitung 
+- Angemeldet-STATUS CHECK 
+
+Abschlusspräsentation 
+ToDo: 
+- Bild und Texteinhalt anpassen 
+- Bugs fixes
+- Grob Inhaltsverzeichnis für die Präsentation erstellen.  
+
