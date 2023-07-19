@@ -1,6 +1,6 @@
 ## Install Nodejs
 
-Node Version Manager (NVM) is a convenient tool that enables you to manage multiple versions of Node.js on your system. In this guide, we'll walk you through installing Node.js version 16.14.0 using NVM on various systems.
+Node Version Manager (NVM) is a convenient tool that enables you to manage multiple versions of Node.js on your system. In this guide, we'll walk you through installing Node.js version ⚠⚠ _**16.14.0**_ ⚠⚠ using NVM on various systems.
 
 <details>
 <summary><h3> Linux (Ubuntu)</h3> </summary>
