@@ -38,6 +38,7 @@ This document describes each component of our web app's architecture and their r
 
 # Architektur
 ![container_diagramm](https://github.com/LeHuth/mmt-frontend/assets/73338557/88cf47d3-0d0a-41b3-8463-2ec6651c7e66)
+![something_diagramm_mmt](https://github.com/LeHuth/mmt-frontend/assets/73338557/1f8edfd4-ad89-4fa7-8185-b833be5266a4)
 
 
 ***
@@ -91,3 +92,12 @@ Veranstaltungen haben, um meine Finanzen zu verwalten.
 7. Als Veranstalter möchte ich eine Benachrichtigung erhalten, wenn Tickets für meine
 Veranstaltungen ausverkauft sind, um informiert zu bleiben und ggf. zusätzliche
 Tickets bereitstellen zu können
+
+![Unbenanntes_Diagramm drawio_1](https://github.com/LeHuth/mmt-frontend/assets/73338557/4cbbf08e-e9b9-49d8-b2e9-13b8ae1140ac)
+
+# Sequenzdiagramm
+![Unbenanntes_Diagramm drawio_3](https://github.com/LeHuth/mmt-frontend/assets/73338557/c8917fb2-904e-440e-8974-0d297128cd0b)
+# Flowcharts
+### Chekout Prozess
+![flowchart_cart](https://github.com/LeHuth/mmt-frontend/assets/73338557/ed65d7d9-ad60-47da-aa2d-c2fae4d47eaa)
+
