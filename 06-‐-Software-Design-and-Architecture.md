@@ -66,3 +66,28 @@ weiß, dass die Transaktion erfolgreich war.
 7. Als Benutzer möchte ich eine übersichtliche und ansprechende Webseite nutzen,
 damit ich leicht finden kann, was ich brauche und die Nutzung der Seite genießen
 kann.
+
+## Veranstalter
+
+1. Als Veranstalter möchte ich mich registrieren können, um ein Veranstalterkonto auf
+der Webseite zu erstellen.
+
+2. Als Veranstalter möchte ich mich einloggen können, um auf mein Veranstalterkonto
+zuzugreifen.
+
+3. Als Veranstalter möchte ich neue Veranstaltungen erstellen können, um Tickets auf
+der Webseite zu verkaufen.
+
+4. Als Veranstalter möchte ich Details zu meinen Veranstaltungen (Datum, Ort, Preis,
+Beschreibung etc.) hinzufügen und aktualisieren können, um potenzielle Ticketkäufer
+zu informieren.
+
+5. Als Veranstalter möchte ich die Anzahl der verkauften Tickets in Echtzeit einsehen
+können, um meine Veranstaltungen zu managen.
+
+6. Als Veranstalter möchte ich eine Übersicht über die Einnahmen meiner
+Veranstaltungen haben, um meine Finanzen zu verwalten.
+
+7. Als Veranstalter möchte ich eine Benachrichtigung erhalten, wenn Tickets für meine
+Veranstaltungen ausverkauft sind, um informiert zu bleiben und ggf. zusätzliche
+Tickets bereitstellen zu können
