@@ -108,3 +108,20 @@ Please follow the [official guide](https://www.mongodb.com/docs/manual/administr
   * BASE_URL=
   * STRIPE_WEBHOOK_SECRET=
 * Run `yarn start`
+
+⚠⚠ **.evn file is needed to run the project!** ⚠⚠
+
+### Available commands
+#### Frontend
+* yarn dev (default development mode)
+* yarn build
+* yarn run
+* yarn start
+* yarn generate
+
+***
+#### Backend
+* yarn start
+* yarn test
+* yarn dev (default development mode)
+* yarn swagger-autogen
