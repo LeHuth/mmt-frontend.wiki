@@ -1,4 +1,4 @@
-This a Markdown version of our swagger doc. You can find the real-deal at https://api.mapmytickets.de/doc/
+This a Markdown version of our swagger doc. You can find the real-deal [here](https://api.mapmytickets.de/doc/)
 
 # REST API
 
