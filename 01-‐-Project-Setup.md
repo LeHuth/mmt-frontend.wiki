@@ -107,7 +107,7 @@ Please follow the [official guide](https://www.mongodb.com/docs/manual/administr
   * MAILTRAP_API_KEY=
   * BASE_URL=
   * STRIPE_WEBHOOK_SECRET=
-* Run `yarn start`
+* Run `yarn dev`
 
 ⚠⚠ **.env file is required to run the project!** ⚠⚠
 
