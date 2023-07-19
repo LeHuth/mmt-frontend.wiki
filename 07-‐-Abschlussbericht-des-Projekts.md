@@ -63,3 +63,5 @@ betrachtet werden sollten. Nur so kann ein Team wachsen und erfolgreich sein. Da
 notwendig, zu akzeptieren, dass nicht alles immer nach Plan verläuft, und sich auf mögliche
 Probleme im Vorfeld vorzubereiten. Diese Präparation kann durch eine gute Planung, die genügend
 Puffer für unvorhergesehene Ereignisse lässt, erleichtert werden.
+
+https://www.figma.com/file/Q3uDKL5d4zTpYna4Vqb0Ch/Ideen?type=design&node-id=323%3A264&mode=design&t=LGReHDu1GJquKLxt-1
