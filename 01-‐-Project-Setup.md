@@ -109,7 +109,7 @@ Please follow the [official guide](https://www.mongodb.com/docs/manual/administr
   * STRIPE_WEBHOOK_SECRET=
 * Run `yarn start`
 
-⚠⚠ **.env file is needed to run the project!** ⚠⚠
+⚠⚠ **.env file is required to run the project!** ⚠⚠
 
 ### Available commands
 #### Frontend
