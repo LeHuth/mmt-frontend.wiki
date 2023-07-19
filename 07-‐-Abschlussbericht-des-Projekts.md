@@ -64,4 +64,8 @@ notwendig, zu akzeptieren, dass nicht alles immer nach Plan verläuft, und sich 
 Probleme im Vorfeld vorzubereiten. Diese Präparation kann durch eine gute Planung, die genügend
 Puffer für unvorhergesehene Ereignisse lässt, erleichtert werden.
 
-https://www.figma.com/file/Q3uDKL5d4zTpYna4Vqb0Ch/Ideen?type=design&node-id=323%3A264&mode=design&t=LGReHDu1GJquKLxt-1
+# Abschlusspräsentation
+Das [Figma Projekt](https://www.figma.com/file/Q3uDKL5d4zTpYna4Vqb0Ch/Ideen?type=design&node-id=323%3A264&mode=design&t=LGReHDu1GJquKLxt-1)
+oder als 
+[PDF](https://github.com/LeHuth/mmt-frontend/files/12094822/MMT_Prasi.pdf)
+
