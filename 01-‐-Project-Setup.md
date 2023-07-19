@@ -88,7 +88,11 @@ Please follow the [official guide](https://www.mongodb.com/docs/manual/administr
 ### Start the Frontend
 * Open your terminal/command prompt and navigate to the root directory of the cloned repository.
 * add a `.env` file to the root of the directory with the following entries:
-  * JWT_SECRET=secret-jwt-key
+  * JWT_SECRET=
+  * NUXT_JWT_SECRET=
+  * MAPTILER_KEY=
+  * BASE_URL=http://localhost:8080
+  * GOOGLE_MAPS_API_KEY=
 * Run `yarn dev`
 
 ### Start the Backend
@@ -97,4 +101,10 @@ Please follow the [official guide](https://www.mongodb.com/docs/manual/administr
   * MONGO_URI=your-mongo-key
   * PORT=8080
   * JWT_SECRET=secret-jwt-key
+  * GC_KEY_FILE=
+  * STRIPE_SECRET_KEY=
+  * STRIPE_PUBLIC_KEY=
+  * MAILTRAP_API_KEY=
+  * BASE_URL=
+  * STRIPE_WEBHOOK_SECRET=
 * Run `yarn start`
